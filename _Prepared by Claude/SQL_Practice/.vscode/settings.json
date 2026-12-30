@@ -1,0 +1,41 @@
+{
+  // ---- SQLTools: the bankprep practice database -------------------------
+  // Already configured. Open any answers/*.sql file and press Ctrl+Alt+R
+  // to run it. The first run asks you to pick this connection; after that it
+  // remembers. Each answer file begins with "SET search_path TO <schema>;"
+  // so the exam's own table names resolve without qualifying them.
+  "sqltools.connections": [
+    {
+      "name": "bankprep (SQL practice)",
+      "driver": "PostgreSQL",
+      "server": "localhost",
+      "port": 5432,
+      "database": "bankprep",
+      "username": "postgres",
+      "password": "",
+      "askForPassword": false,
+      "connectionTimeout": 15,
+      "previewLimit": 200
+    }
+  ],
+  "sqltools.useNodeRuntime": true,
+  "sqltools.highlightQuery": true,
+  "sqltools.showStatusbar": true,
+  "sqltools.results.location": "beside",
+  "sqltools.format": {
+    "language": "sql",
+    "reservedWordCase": "upper",
+    "indentSize": 4
+  },
+
+  // ---- editor niceties for writing SQL by hand --------------------------
+  "[sql]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on",
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "files.trimTrailingWhitespace": true
+  },
+  "files.associations": { "*.sql": "sql" },
+  "files.eol": "\n"
+}

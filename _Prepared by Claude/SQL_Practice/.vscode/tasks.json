@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Grade this answer",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "${fileBasenameNoExtension}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "group": { "kind": "build", "isDefault": true },
+      "detail": "Ctrl+Shift+B - grades the answer file you are editing"
+    },
+    {
+      "label": "Show the reference answer",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "${fileBasenameNoExtension}", "--show"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "detail": "Last resort - reveals the model answer and its teaching notes"
+    },
+    {
+      "label": "Run this answer (just show the rows)",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "${fileBasenameNoExtension}", "--run"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Progress - list all problems",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "--list"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Grade everything answered so far",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "--all"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Rebuild the database from scratch",
+      "type": "shell",
+      "command": "python",
+      "args": ["check.py", "--setup"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "detail": "Undoes any damage from an experiment and restores the seed data"
+    }
+  ]
+}

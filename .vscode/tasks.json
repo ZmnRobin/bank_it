@@ -1,0 +1,132 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SQL: Grade this answer",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "${fileBasenameNoExtension}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "detail": "Ctrl+Shift+B - grades the answer file you are editing",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "SQL: Show the reference answer",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "${fileBasenameNoExtension}",
+        "--show"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "detail": "Last resort - reveals the model answer and its teaching notes"
+    },
+    {
+      "label": "SQL: Run this answer (just show the rows)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "${fileBasenameNoExtension}",
+        "--run"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      }
+    },
+    {
+      "label": "SQL: Progress - list all problems",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "--list"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      }
+    },
+    {
+      "label": "SQL: Grade everything answered so far",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "--all"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "SQL: Rebuild the database from scratch",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "check.py",
+        "--setup"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/_Prepared by Claude/SQL_Practice"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "detail": "Undoes any damage from an experiment and restores the seed data"
+    }
+  ]
+}

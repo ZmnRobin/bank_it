@@ -1,0 +1,13 @@
+-- ==========================================================================
+--  J10   ·   schema: public   ·   written answer (not auto-graded)
+-- --------------------------------------------------------------------------
+--  Write, from memory, the logical execution order of a SELECT statement —
+--  all eight steps, FROM through LIMIT — and mark where WHERE, GROUP BY,
+--  HAVING, SELECT aliases and ORDER BY sit. This single fact answers "WHERE
+--  vs HAVING", "why can't I use an alias in WHERE", and "analyse this
+--  query".
+-- ==========================================================================
+--  Run: Ctrl+Alt+R     Grade: Ctrl+Shift+B     Answer: python check.py J10 --show
+-- ==========================================================================
+
+-- your answer below:
